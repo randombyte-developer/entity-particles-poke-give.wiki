@@ -3,6 +3,7 @@
 ### Command
 
 `/entityparticlespokegive <player> <pokemon> <particle-id> [poke-args]`
+
 `/eppg <player> <pokemon> <particle-id> [poke-args]`
 
 Perm: `entity-particles-poke-give`
